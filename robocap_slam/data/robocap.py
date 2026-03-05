@@ -62,7 +62,7 @@ class RobocapTrackConfig(BaseTrackDatasetConfig):
 
     _target: type = field(default_factory=lambda: RobocapTrackDataset)
     """Target class to instantiate."""
-    root_directory: Path = Path("/mnt/8tb/data/robocap")
+    root_directory: Path = Path("data/robocap")
     """Root directory containing robocap data."""
     device_id: str = "f408193e6447b3b0"
     """Device identifier."""

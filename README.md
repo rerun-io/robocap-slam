@@ -19,7 +19,7 @@ Multicamera visual odometry and SLAM using [NVIDIA cuVSLAM](https://github.com/N
 
 ## Installation
 
-Make sure you have the [Pixi](https://pixi.sh/latest/#installation) package manager installed.
+Make sure you have the [Pixi](https://pixi.sh/latest/#installation) package manager installed and the [`hf` CLI](https://huggingface.co/docs/huggingface_hub/guides/cli) is available on your PATH (used to download example data).
 
 TL;DR install Pixi:
 ```bash
@@ -34,6 +34,8 @@ git clone https://github.com/rerun-io/robocap-slam.git
 cd robocap-slam
 pixi run track-robocap
 ```
+
+On the first run, an example dataset (~100 MB) is automatically downloaded from [HuggingFace](https://huggingface.co/datasets/pablovela5620/robocap-example) into `data/robocap/`. Subsequent runs skip the download.
 
 All commands can be listed with `pixi task list`.
 
@@ -79,7 +81,7 @@ python tools/track_odometry.py robocap
 
 # Custom data path and session
 python tools/track_odometry.py robocap \
-    --root-directory /data/robocap \
+    --root-directory /path/to/robocap \
     --device-id abc123 \
     --session-id 5 \
     --segment-id 2 \

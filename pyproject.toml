@@ -12,8 +12,9 @@ channels = ["https://prefix.dev/ai-demos", "https://prefix.dev/conda-forge"]
 platforms = ["linux-aarch64", "linux-64"]
 
 [tool.pixi.tasks]
-track-robocap = { cmd = "python tools/track_odometry.py robocap", description = "Run multicamera visual odometry on Robocap data" }
-track-robocap-slam = { cmd = "python tools/track_slam.py robocap", description = "Run multicamera visual SLAM on Robocap data" }
+_download-robocap-example = { cmd = """test -d data/robocap/f408193e6447b3b0_session_14 || hf download pablovela5620/robocap-example --repo-type dataset --local-dir data/robocap""", outputs = ["data/robocap/f408193e6447b3b0_session_14"], description = "Download example Robocap dataset from HuggingFace" }
+track-robocap = { cmd = "python tools/track_odometry.py robocap", depends-on = ["_download-robocap-example"], description = "Run multicamera visual odometry on Robocap data" }
+track-robocap-slam = { cmd = "python tools/track_slam.py robocap", depends-on = ["_download-robocap-example"], description = "Run multicamera visual SLAM on Robocap data" }
 
 [tool.pixi.dependencies]
 python = "3.10.*"

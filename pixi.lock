@@ -8337,7 +8337,7 @@ packages:
 - pypi: ./
   name: robocap-slam
   version: 0.1.0
-  sha256: efa33d4990ed92d51b3db623f06ae5e0ba2bf9e3ca2d33eac37f2972ea5a7539
+  sha256: e772b47434b8a31c79a1513596bbb0ce93f10ae270c24d823579a66fb77c5908
 - conda: https://prefix.dev/conda-forge/linux-64/ruff-0.15.4-h40fa522_2.conda
   noarch: python
   sha256: f0a7d31e2f8de0548ad8d3212bf2df07f0387e1bfe1e2b35521f5955a6c5767f

@@ -8,6 +8,9 @@ __pycache__
 build
 dist
 
+# Data (auto-downloaded from HuggingFace)
+/data/
+
 # IDE
 .idea
 .vscode
