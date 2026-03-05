@@ -31,6 +31,7 @@ pyarrow = ">=20.0.0,<21"
 pip = ">=25.1.1,<26"
 av = "*"
 pyserde = "*"
+huggingface_hub = ">=0.27,<1"
 
 [tool.pixi.pypi-dependencies]
 robocap-slam = { path = ".", editable = true }

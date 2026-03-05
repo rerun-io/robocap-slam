@@ -19,7 +19,7 @@ Multicamera visual odometry and SLAM using [NVIDIA cuVSLAM](https://github.com/N
 
 ## Installation
 
-Make sure you have the [Pixi](https://pixi.sh/latest/#installation) package manager installed and the [`hf` CLI](https://huggingface.co/docs/huggingface_hub/guides/cli) is available on your PATH (used to download example data).
+Make sure you have the [Pixi](https://pixi.sh/latest/#installation) package manager installed.
 
 TL;DR install Pixi:
 ```bash
